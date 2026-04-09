@@ -1,0 +1,16 @@
+{
+  "name": "smart-parking-lot",
+  "version": "1.0.0",
+  "description": "Design a backend system to manage parking efficiently.",
+  "main": "index.js",
+  "scripts": {
+  "start": "node src/app.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}
